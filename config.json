@@ -7,7 +7,7 @@
       "run_at": "2026-12-12T17:00:00+08:00",
       "enabled": true,
       "variant_keywords": [],
-      "max_price_twd": null
+      "max_price_twd": 9999
     },
     {
       "name": "iPhone 18 Pro",
@@ -18,7 +18,7 @@
         "256GB",
         "黑色"
       ],
-      "max_price_twd": null
+      "max_price_twd": 31212
     },
     {
       "name": "Nintendo Switch 2",
@@ -28,7 +28,7 @@
       "variant_keywords": [
         "單主機"
       ],
-      "max_price_twd": null
+      "max_price_twd": 1212
     },
     {
       "name": "Samsung 移動顯示器",
@@ -38,7 +38,7 @@
       "variant_keywords": [
         "S32FM703UC白+移動式立架白"
       ],
-      "max_price_twd": null
+      "max_price_twd": 6450
     }
   ],
   "browser": {
