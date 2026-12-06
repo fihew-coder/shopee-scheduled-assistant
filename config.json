@@ -1,0 +1,41 @@
+{
+  "timezone": "Asia/Taipei",
+  "jobs": [
+    {
+      "name": "PS5",
+      "url": "https://shopee.tw/product-i.54598032.23262777178",
+      "run_at": "2026-12-12T17:00:00+08:00",
+      "enabled": true,
+      "variant_keywords": [],
+      "max_price_twd": null
+    },
+    {
+      "name": "iPhone 18 Pro",
+      "url": "https://shopee.tw/product-i.188277742.43284132783",
+      "run_at": "2026-12-12T18:00:00+08:00",
+      "enabled": true,
+      "variant_keywords": [],
+      "max_price_twd": null
+    },
+    {
+      "name": "Nintendo Switch 2",
+      "url": "https://shopee.tw/product-i.265108719.26384156426",
+      "run_at": "2026-12-12T20:00:00+08:00",
+      "enabled": true,
+      "variant_keywords": [],
+      "max_price_twd": null
+    },
+    {
+      "name": "Samsung 移動顯示器",
+      "url": "https://shopee.tw/product-i.516299104.27273211122",
+      "run_at": "2026-12-12T23:00:00+08:00",
+      "enabled": true,
+      "variant_keywords": [],
+      "max_price_twd": null
+    }
+  ],
+  "browser": {
+    "profile_dir": "/workspace/shopee_assistant/chrome-profile",
+    "headless": false
+  }
+}
