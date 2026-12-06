@@ -14,7 +14,10 @@
       "url": "https://shopee.tw/product-i.188277742.43284132783",
       "run_at": "2026-12-12T18:00:00+08:00",
       "enabled": true,
-      "variant_keywords": [],
+      "variant_keywords": [
+        "256GB",
+        "黑色"
+      ],
       "max_price_twd": null
     },
     {
@@ -22,7 +25,9 @@
       "url": "https://shopee.tw/product-i.265108719.26384156426",
       "run_at": "2026-12-12T20:00:00+08:00",
       "enabled": true,
-      "variant_keywords": [],
+      "variant_keywords": [
+        "單主機"
+      ],
       "max_price_twd": null
     },
     {
@@ -30,7 +35,9 @@
       "url": "https://shopee.tw/product-i.516299104.27273211122",
       "run_at": "2026-12-12T23:00:00+08:00",
       "enabled": true,
-      "variant_keywords": [],
+      "variant_keywords": [
+        "S32FM703UC白+移動式立架白"
+      ],
       "max_price_twd": null
     }
   ],
